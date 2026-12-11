@@ -72,6 +72,17 @@ The board is powered from battery voltage (VBAT). A buck converter steps this do
 
 ---
 
+## 3D model
+
+The 3D model of the board is in the 3d-output folder as a PDF generated from the Altium output job. GitHub cannot display it, so download it and open it in Adobe Acrobat Reader:
+
+1. Open the file in Adobe Acrobat Reader.
+2. Left-click on the 3D model area.
+3. When Adobe asks, choose to trust the source.
+4. Left-click on the model again to activate it, then rotate and zoom as needed.
+
+---
+
 ## Tools
 
 - Altium Designer for schematic capture and PCB layout
