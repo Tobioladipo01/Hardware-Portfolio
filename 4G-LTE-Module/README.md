@@ -71,7 +71,7 @@ The module is currently being integrated into an IoT gateway device. In this set
 
 ## 3D model
 
-The 3D model of the board is in the `3d-output` folder as a PDF generated from the Altium output job. GitHub cannot display it, so download it and open it in Adobe Acrobat Reader:
+The 3D model of the board is in the 3d-output folder as a PDF generated from the Altium output job. GitHub cannot display it, so download it and open it in Adobe Acrobat Reader:
 
 1. Open the file in Adobe Acrobat Reader.
 2. Left-click on the 3D model area.
